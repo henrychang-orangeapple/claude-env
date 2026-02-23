@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "skills": {
+    "104-sourcing": {
+      "source": "kevin-shu/104-sourcing",
+      "sourceType": "github",
+      "computedHash": "c88342d1c390556f27951d2c86ab84ea460ddaf328945387adde9c18fed86e67"
+    }
+  }
+}
